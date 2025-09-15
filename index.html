@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Abdullah Al Mosabbir- Hematologist</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image/iconnn_no_bg.png">
+    <link rel="shortcut icon" type="image/png" href="image/iconnn_no_bg.png">
+    <link rel="apple-touch-icon" href="image/iconnn_no_bg.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+
+        <!-- Main Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Left Section: Logo -->
+                <div class="nav-left">
+                    <div class="nav-logo">
+                        <a href="index.html" class="logo-container clickable-logo">
+                            <img src="image/iconnn.png" alt="ডাঃ আবদুল্লাহ আল মোছাব্বির লোগো" class="nav-logo-img"> 
+                            <div class="logo-text">
+                                <h2 data-bn="ডাঃ আবদুল্লাহ আল মোছাব্বির" data-en="Dr. Abdullah Al Mosabbir" style="color: white !important; text-decoration: none !important;">ডাঃ আবদুল্লাহ আল মোছাব্বির</h2>
+                                <p data-bn="হেমাটোলজিস্ট ও গবেষক" data-en="Hematologist & Researcher" style="color: rgba(255, 255, 255, 0.9) !important; text-decoration: none !important;">হেমাটোলজিস্ট ও গবেষক</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Center Section: Navigation Menu -->
+                <div class="nav-center">
+                    <ul class="nav-menu">
+                        <li><a href="index.html" class="nav-link active" data-bn="হোম" data-en="Home">হোম</a></li>
+                        <li><a href="about.html" class="nav-link" data-bn="পরিচিতি" data-en="About">পরিচিতি</a></li>
+                        <li><a href="appointment.html" class="nav-link" data-bn="চেম্বার সমূহ" data-en="Chambers">চেম্বার সমূহ</a></li>
+                        <li><a href="research.html" class="nav-link" data-bn="গবেষণা" data-en="Research">গবেষণা</a></li>
+                    </ul>
+                </div>
+
+                <!-- Right Section: Language & Appointment -->
+                <div class="nav-right">
+                    <div class="language-switcher">
+                        <button id="lang-toggle-btn" class="lang-switch-btn" aria-label="Switch Language">En</button>
+                    </div>
+                    <div class="appointment-button">
+                        <a href="appointment.html" class="btn-appointment" data-bn="অ্যাপয়েন্টমেন্ট" data-en="Appointment">অ্যাপয়েন্টমেন্ট</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Hamburger -->
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <!-- <div class="specialty-tag">
+                        <span class="specialty-highlight highlight-super">থ্যালাসেমিয়া, রক্তরোগ ও মেডিসিন বিশেষজ্ঞ</span>
+                    </div> -->
+
+                    <h1 class="hero-title" data-bn="ডাঃ আবদুল্লাহ আল মোছাব্বির" data-en="Dr. Abdullah Al Mosabbir">
+                        ডাঃ আবদুল্লাহ আল মোছাব্বির
+                    </h1>
+
+                    <div class="qualifications">
+                        <p data-bn="এমবিবিএস (ডিএমসি), বিসিএস (স্বাস্থ্য), এমএসিপি (ইউএসএ), সিসিডি (বারডেম), এফসিপিএস (মেডিসিন ১ম পর্ব), এফসিপিএস (হেমাটোলজি)" data-en="MBBS (DMC), BCS (Health), MACP (USA), CCD (BIRDEM), FCPS (Medicine P1), FCPS (Hematology)">এমবিবিএস (ডিএমসি), বিসিএস (স্বাস্থ্য), এমএসিপি (ইউএসএ), সিসিডি (বারডেম), এফসিপিএস (মেডিসিন ১ম পর্ব), এফসিপিএস (হেমাটোলজি)</p>
+                    </div>
+
+                    <div class="position">
+                        <h3 data-bn="সহকারী অধ্যাপক" data-en="Assistant Professor">সহকারী অধ্যাপক</h3>
+                        <p data-bn="হেমাটোলজি ও বিএমটি ইউনিট, ঢাকা মেডিকেল কলেজ হাসপাতাল" data-en="Hematology & BMT Unit, Dhaka Medical College Hospital">হেমাটোলজি ও বিএমটি ইউনিট, ঢাকা মেডিকেল কলেজ হাসপাতাল</p>
+                    </div>
+
+                    <div class="description">
+                        <p data-bn="ডাঃ আবদুল্লাহ আল মোছাব্বির গত ১০ বছরেরও বেশি সময় ধরে রক্তরোগ, থ্যালাসেমিয়া ও ব্লাড ক্যান্সারের মতো জটিল রোগের চিকিৎসা সেবা প্রদান করছেন।" data-en="Dr. Abdullah Al Mosabbir has been providing medical care for complex conditions like blood disorders, thalassemia, and blood cancers for over 10 years.">ডাঃ আবদুল্লাহ আল মোছাব্বির গত ১০ বছরেরও বেশি সময় ধরে রক্তরোগ, থ্যালাসেমিয়া ও ব্লাড ক্যান্সারের মতো জটিল রোগের চিকিৎসা সেবা প্রদান করছেন।</p>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem;">
+                        <a href="about.html" class="btn btn-outline" data-bn="বিস্তারিত জানুন" data-en="Learn More">বিস্তারিত জানুন</a>
+                        <a href="appointment.html" class="btn btn-primary" data-bn="অ্যাপয়েন্টমেন্ট নিন" data-en="Book Appointment">অ্যাপয়েন্টমেন্ট নিন</a>
+                    </div>
+                    <br>
+                    <br>
+                    <br>
+                    <div class="callout-content">
+                        <div class="callout-text">
+                            <p data-bn="সময়মত ও উপযুক্ত চিকিৎসার মাধ্যমে অধিকাংশ রক্তরোগ সম্পূর্ণভাবে নিরাময়যোগ্য।" data-en="With timely and appropriate treatment, most blood disorders are completely curable.">সময়মত ও উপযুক্ত চিকিৎসার মাধ্যমে অধিকাংশ রক্তরোগ সম্পূর্ণভাবে নিরাময়যোগ্য।</p>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="hero-image">
+                    <div class="doctor-image-container">
+                        <div class="doctor-image">
+                            <img src="image/doctor.jpg" alt="ডাঃ আবদুল্লাহ আল মোছাব্বির">
+                        </div>
+                        <br>
+                        <div class="doctor-specialty">
+                            <span class="highlight-super" data-bn="থ্যালাসেমিয়া, ব্লাড ক্যান্সার ও রক্তরোগ মেডিসিন বিশেষজ্ঞ" data-en="Thalassemia, Blood Cancer & Blood Disorder Medicine Specialist">থ্যালাসেমিয়া, ব্লাড ক্যান্সার ও রক্তরোগ মেডিসিন বিশেষজ্ঞ</span>
+                        </div>
+                        <!-- <div class="badge">
+                            <span>রক্তরোগ বিশেষজ্ঞত্ব</span>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Quick Info Section -->
+    <section class="quick-info">
+        <div class="container">
+            <div class="info-cards">
+                <div class="info-card">
+                    <div class="card-icon">🩺</div>
+                    <h3 data-bn="১০+ বছর অভিজ্ঞতা" data-en="10+ Years Experience">১০+ বছর অভিজ্ঞতা</h3>
+                    <p data-bn="থ্যালাসেমিয়া, ব্লাড ক্যান্সার ও অন্যান্য রক্তরোগ চিকিৎসায়" data-en="in treating thalassemia, blood cancer and other blood disorders">থ্যালাসেমিয়া, ব্লাড ক্যান্সার ও অন্যান্য রক্তরোগ চিকিৎসায়</p>
+                </div>
+                <div class="info-card">
+                    <div class="card-icon">🏥</div>
+                    <h3 data-bn="বিশেষজ্ঞ চিকিৎসাসেবা" data-en="Specialized Medical Services">বিশেষজ্ঞ চিকিৎসাসেবা</h3>
+                    <p data-bn="থ্যালাসেমিয়া, লিউকেমিয়া, লিম্ফোমা, মাইলোমা, আইটিপি ও কেমোথেরাপি" data-en="Thalassemia, Leukemia, Lymphoma, Myeloma, ITP & Chemotherapy">থ্যালাসেমিয়া, লিউকেমিয়া, লিম্ফোমা, মাইলোমা, আইটিপি ও কেমোথেরাপি</p>
+                </div>
+                <div class="info-card">
+                    <div class="card-icon">⭐</div>
+                    <h3 data-bn="১৫+ প্রকাশিত গবেষণা" data-en="15+ Published Research">১৫+ প্রকাশিত গবেষণা</h3>
+                    <p data-bn="স্বীকৃত জাতীয় ও আন্তর্জাতিক জার্নালে" data-en="in recognized national and international journals">স্বীকৃত জাতীয় ও আন্তর্জাতিক জার্নালে</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- পরিচিতি Section -->
+    <section class="parichiti-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-bn="পরিচিতি" data-en="Introduction">পরিচিতি</h2>
+                <p data-bn="ডাঃ আবদুল্লাহ আল মোছাব্বির সম্পর্কে বিস্তারিত তথ্য" data-en="Detailed information about Dr. Abdullah Al Mosabbir">ডাঃ আবদুল্লাহ আল মোছাব্বির সম্পর্কে বিস্তারিত তথ্য</p>
+            </div>
+
+            <div class="tab-container">
+                <div class="tab-nav">
+                    <button class="tab-btn active" data-tab="brief-intro" data-bn="সংক্ষিপ্ত পরিচিতি" data-en="Brief Introduction">সংক্ষিপ্ত পরিচিতি</button>
+                    <button class="tab-btn" data-tab="chamber" data-bn="চেম্বার" data-en="Chamber">চেম্বার</button>
+                    <button class="tab-btn" data-tab="membership" data-bn="সদস্যপদ" data-en="Membership">সদস্যপদ</button>
+                </div>
+
+                <div class="tab-content">
+                    <div class="tab-pane active" id="brief-intro">
+                        <div class="brief-intro-content">
+                            <div class="intro-grid">
+                                <div class="intro-image">
+                                    <img src="image/doctor.jpg" alt="ডাঃ আবদুল্লাহ আল মোছাব্বির">
+                                    <div class="intro-highlight">
+                                        <span class="highlight-super" data-bn="রক্তরোগ চিকিৎসায় ১০ বছরের বেশি অভিজ্ঞতা" data-en="Over 10 years of experience in blood disease treatment">রক্তরোগ চিকিৎসায় ১০ বছরের বেশি অভিজ্ঞতা</span>
+                                    </div>
+                                </div>
+                                <div class="intro-details">
+                                    <h3 data-bn="ডাঃ আবদুল্লাহ আল মোছাব্বির" data-en="Dr. Abdullah Al Moshabbir">ডাঃ আবদুল্লাহ আল মোছাব্বির</h3>
+                                    <p class="specialty-text" data-bn="অভিজ্ঞ রক্তরোগ মেডিসিন বিশেষজ্ঞ (হেমাটোলজিস্ট)" data-en="Experienced Hematologist">অভিজ্ঞ রক্তরোগ মেডিসিন বিশেষজ্ঞ (হেমাটোলজিস্ট)</p>
+
+                                    <div class="intro-section">
+                                        <h4 data-bn="🩺 বিশেষত্ব" data-en="🩺 Specialties">🩺 বিশেষত্ব</h4>
+                                        <p data-bn="ডাঃ আবদুল্লাহ আল মোছাব্বির একজন অভিজ্ঞ রক্তরোগ মেডিসিন বিশেষজ্ঞ (হেমাটোলজিস্ট)। দীর্ঘ ১০ বছরেরও বেশি সময় ধরে তিনি রক্তের বিভিন্ন জটিল রোগ নির্ণয় ও চিকিৎসায় সফলতার সঙ্গে কাজ করে যাচ্ছেন।" data-en="Dr. Abdullah Al Moshabbir is an experienced Hematologist. He has been successfully working in the diagnosis and treatment of various complex blood diseases for more than 10 years.">ডাঃ আবদুল্লাহ আল মোছাব্বির একজন অভিজ্ঞ রক্তরোগ মেডিসিন বিশেষজ্ঞ (হেমাটোলজিস্ট)। দীর্ঘ ১০ বছরেরও বেশি সময় ধরে তিনি রক্তের বিভিন্ন জটিল রোগ নির্ণয় ও চিকিৎসায় সফলতার সঙ্গে কাজ করে যাচ্ছেন।</p>
+                                    </div>
+
+                                    <div class="intro-section">
+                                        <h4 data-bn="🎓 শিক্ষাগত পটভূমি" data-en="🎓 Educational Background">🎓 শিক্ষাগত পটভূমি</h4>
+                                        <p data-bn="তিনি দেশের অন্যতম সেরা চিকিৎসা প্রতিষ্ঠান ঢাকা মেডিকেল কলেজ (DMC) থেকে এমবিবিএস ডিগ্রি অর্জন করেন। পরবর্তীতে, তিনি বাংলাদেশের প্রখ্যাত প্রতিষ্ঠান বাংলাদেশ কলেজ অব ফিজিশিয়ানস অ্যান্ড সার্জনস (BCPS) থেকে ক্লিনিক্যাল ও ল্যাবরেটরি হেমাটোলজিতে চার বছরের গভীর প্রশিক্ষণ শেষে হেমাটোলজি বিষয়ে FCPS ডিগ্রি অর্জন করেন।" data-en="He obtained his MBBS degree from Dhaka Medical College (DMC), one of the best medical institutions in the country. Later, he obtained his FCPS degree in Hematology after four years of intensive training in Clinical and Laboratory Hematology from Bangladesh College of Physicians and Surgeons (BCPS), a renowned institution in Bangladesh.">তিনি দেশের অন্যতম সেরা চিকিৎসা প্রতিষ্ঠান ঢাকা মেডিকেল কলেজ (DMC) থেকে এমবিবিএস ডিগ্রি অর্জন করেন। পরবর্তীতে, তিনি বাংলাদেশের প্রখ্যাত প্রতিষ্ঠান বাংলাদেশ কলেজ অব ফিজিশিয়ানস অ্যান্ড সার্জনস (BCPS) থেকে ক্লিনিক্যাল ও ল্যাবরেটরি হেমাটোলজিতে চার বছরের গভীর প্রশিক্ষণ শেষে হেমাটোলজি বিষয়ে FCPS ডিগ্রি অর্জন করেন।</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="detailed-intro">
+                                <div class="intro-section">
+                                    <h4 data-bn="💼 বর্তমান অবস্থান" data-en="💼 Current Position">💼 বর্তমান অবস্থান</h4>
+                                    <p data-bn="বর্তমানে তিনি ঢাকা মেডিকেল কলেজ হাসপাতালের হেমাটোলজি ও বিএমটি (Bone Marrow Transplant) বিভাগে সহকারী অধ্যাপক হিসেবে কর্মরত আছেন। এছাড়াও, অস্থিমজ্জা প্রতিস্থাপনের (Bone Marrow Transplant) উপর তাঁর বিশেষ অভিজ্ঞতা রয়েছে।" data-en="He is currently working as an Assistant Professor in the Department of Hematology and BMT (Bone Marrow Transplant) at Dhaka Medical College Hospital. He also has special experience in Bone Marrow Transplant.">বর্তমানে তিনি ঢাকা মেডিকেল কলেজ হাসপাতালের হেমাটোলজি ও বিএমটি (Bone Marrow Transplant) বিভাগে সহকারী অধ্যাপক হিসেবে কর্মরত আছেন। এছাড়াও, অস্থিমজ্জা প্রতিস্থাপনের (Bone Marrow Transplant) উপর তাঁর বিশেষ অভিজ্ঞতা রয়েছে।</p>
+                                </div>
+
+                                <div class="intro-section">
+                                    <h4 data-bn="🔬 ল্যাবরেটরি দক্ষতা" data-en="🔬 Laboratory Skills">🔬 ল্যাবরেটরি দক্ষতা</h4>
+                                    <p data-bn="ক্লিনিক্যাল দক্ষতার পাশাপাশি হেমাটোলজির ল্যাবরেটরিতেও তাঁর অভিজ্ঞতা রয়েছে। ব্লাড ফিল্ম পরীক্ষা, অস্থিমজ্জা পরীক্ষা (Bone marrow study), ইলেক্ট্রোফোরেসিস, ইমিউনোফেনোটাইপিং, সাইটোজেনেটিক ও মলিকুলার স্টাডিজের মতো অত্যাধুনিক পরীক্ষা-নিরীক্ষা পদ্ধতিতে তার বিশেষ দক্ষতা ও জ্ঞান রয়েছে।" data-en="Along with clinical skills, he also has experience in hematology laboratories. He has special skills and knowledge in state-of-the-art testing methods such as blood film examination, bone marrow study, electrophoresis, immunophenotyping, cytogenetic and molecular studies.">ক্লিনিক্যাল দক্ষতার পাশাপাশি হেমাটোলজির ল্যাবরেটরিতেও তাঁর অভিজ্ঞতা রয়েছে। ব্লাড ফিল্ম পরীক্ষা, অস্থিমজ্জা পরীক্ষা (Bone marrow study), ইলেক্ট্রোফোরেসিস, ইমিউনোফেনোটাইপিং, সাইটোজেনেটিক ও মলিকুলার স্টাডিজের মতো অত্যাধুনিক পরীক্ষা-নিরীক্ষা পদ্ধতিতে তার বিশেষ দক্ষতা ও জ্ঞান রয়েছে।</p>
+                                </div>
+
+                                <div class="intro-section">
+                                    <h4 data-bn="📝 গবেষণা ও প্রকাশনা" data-en="📝 Research and Publications">📝 গবেষণা ও প্রকাশনা</h4>
+                                    <p data-bn="চিকিৎসা সেবার পাশাপাশি ডাঃ মোছাব্বির গবেষণার প্রতি অত্যন্ত আগ্রহী। থ্যালাসেমিয়া, লিউকেমিয়া এবং বিভিন্ন সংক্রামক রোগ তাঁর গবেষণার মূল ক্ষেত্র। ডাঃ মোছাব্বির ইতোমধ্যেই ২০টিরও বেশি গবেষণা প্রবন্ধ স্বনামধন্য দেশি ও আন্তর্জাতিক জার্নালে প্রকাশ করেছেন।" data-en="Apart from medical services, Dr. Moshabbir is very interested in research. Thalassemia, leukemia and various infectious diseases are the main areas of his research. Dr. Moshabbir has already published more than 20 research articles in reputed domestic and international journals.">চিকিৎসা সেবার পাশাপাশি ডাঃ মোছাব্বির গবেষণার প্রতি অত্যন্ত আগ্রহী। থ্যালাসেমিয়া, লিউকেমিয়া এবং বিভিন্ন সংক্রামক রোগ তাঁর গবেষণার মূল ক্ষেত্র। ডাঃ মোছাব্বির ইতোমধ্যেই ২০টিরও বেশি গবেষণা প্রবন্ধ স্বনামধন্য দেশি ও আন্তর্জাতিক জার্নালে প্রকাশ করেছেন।</p>
+                                </div>
+
+                                <div class="intro-section">
+                                    <h4 data-bn="🎯 লক্ষ্য" data-en="🎯 Goals">🎯 লক্ষ্য</h4>
+                                    <p data-bn="তিনি তাঁর কাজের মাধ্যমে দেশ ও মানুষের সেবায় নিজেকে উৎসর্গ করতে প্রতিশ্রুতিবদ্ধ। রোগীদের প্রতি সহানুভূতি, নিবিড় পর্যবেক্ষণ এবং আধুনিক চিকিৎসার মাধ্যমে সর্বোচ্চ মানের সেবা নিশ্চিত করাই ডাঃ মোছাব্বিরের মূল লক্ষ্য।" data-en="He is committed to dedicating himself to serving the country and people through his work. Dr. Moshabbir's main goal is to ensure the highest quality of service through compassion for patients, close observation and modern treatment.">তিনি তাঁর কাজের মাধ্যমে দেশ ও মানুষের সেবায় নিজেকে উৎসর্গ করতে প্রতিশ্রুতিবদ্ধ। রোগীদের প্রতি সহানুভূতি, নিবিড় পর্যবেক্ষণ এবং আধুনিক চিকিৎসার মাধ্যমে সর্বোচ্চ মানের সেবা নিশ্চিত করাই ডাঃ মোছাব্বিরের মূল লক্ষ্য।</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="chamber">
+                        <div class="chamber-content">
+                            <div class="chamber-grid" style="display: flex; gap: 2rem; align-items: flex-start;">
+                                <div class="chamber-info" style="flex: 2;">
+                                    <h3 data-bn="চেম্বার তথ্য" data-en="Chamber Information">চেম্বার তথ্য</h3>
+                                    <div class="chamber-cards-row" style="display: flex; gap: 2rem;">
+                                        <!-- 1st chamber card -->
+                                        <div class="chamber-card primary-chamber">
+                                            <div class="chamber-details">
+                                                <p><strong data-bn="ইবনে সিনা ডায়াগনস্টিক এন্ড কনসালটেশান সেন্টার, যাত্রাবাড়ী শাখা" data-en="Ibn Sina Diagnostic and Consultation Center, Jatrabari Branch">ইবনে সিনা ডায়াগনস্টিক এন্ড কনসালটেশান সেন্টার, যাত্রাবাড়ী শাখা</strong></p>
+                                                <p data-bn="📍বাড়ি # ৭৯/১/ই, ডেমরা রোড, বিবির বাগিচা, উত্তর যাত্রাবাড়ী, ঢাকা- ১২০৪" data-en="📍House # 79/1/E, Demra Road, Bibi Bagicha, North Jatrabari, Dhaka-1204">📍বাড়ি # ৭৯/১/ই, ডেমরা রোড, বিবির বাগিচা, উত্তর যাত্রাবাড়ী, ঢাকা- ১২০৪</p>
+                                                <p>📞 <span data-bn="হটলাইনঃ" data-en="Hotline:">হটলাইনঃ</span> <a href="tel:+8809610009626" style="color: inherit; text-decoration: none;" data-bn="০৯৬১০০০৯৬২৬" data-en="09610009626">০৯৬১০০০৯৬২৬</a></p>
+                                                <div class="schedule">
+                                                    <h5 data-bn="⏰ সময়সূচী" data-en="⏰ Schedule">⏰ সময়সূচী</h5>
+                                                    <div class="schedule-item">
+                                                        <span class="day" data-bn="রবি, মঙ্গল ও বৃহস্পতিবার" data-en="Sunday, Tuesday & Thursday">রবি, মঙ্গল ও বৃহস্পতিবার</span>
+                                                    </div>
+                                                    <div class="schedule-item">
+                                                        <span class="day" data-bn="সন্ধা ৬:০০ - রাত ৯:০০" data-en="6:00 PM - 9:00 PM">সন্ধা ৬:০০ - রাত ৯:০০</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- 2nd chamber card -->
+                                        <div class="chamber-card primary-chamber">
+                                            <div class="chamber-details">
+                                                <p><strong data-bn="মেডিনোভা, ইংলিশ রোড শাখা" data-en="Medinova, English Road Branch">মেডিনোভা, ইংলিশ রোড শাখা</strong></p>
+                                                <p data-bn="📍৩১, জনসন রোড (রায় সাহেব বাজার), ঢাকা-১১০০" data-en="📍31, Johnson Road (Roy Saheb Bazar), Dhaka-1100">📍৩১, জনসন রোড (রায় সাহেব বাজার), ঢাকা-১১০০</p>
+                                                <p>📞 <span data-bn="হটলাইনঃ" data-en="Hotline:">হটলাইনঃ</span> <a href="tel:+8801731349359" style="color: inherit; text-decoration: none;" data-bn="০১৭৩১৩৪৯৩৫৯" data-en="01731349359">০১৭৩১৩৪৯৩৫৯</a></p>
+                                                <div class="schedule">
+                                                    <h5 data-bn="⏰ সময়সূচী" data-en="⏰ Schedule">⏰ সময়সূচী</h5>
+                                                    <div class="schedule-item">
+                                                        <span class="day" data-bn="প্রতিদিন বিকাল ৩:০০ - সন্ধ্যা ৫:০০" data-en="Daily 3:00 PM - 5:00 PM">প্রতিদিন বিকাল ৩:০০ - সন্ধ্যা ৫:০০</span>
+                                                    </div>
+                                                    <div class="schedule-item">
+                                                        <span class="day" data-bn="(শুক্রবার ও সরকারী ছুটির দিন ব্যতীত)" data-en="(Except Friday & Government Holidays)">(শুক্রবার ও সরকারী ছুটির দিন ব্যতীত)</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- 3rd chamber card -->
+                                        <div class="chamber-card primary-chamber">
+                                            <div class="chamber-details">
+                                                <p><strong data-bn="রেডিয়াম ডায়াগনস্টিক সেন্টার, কাপাসিয়া শাখা" data-en="Radium Diagnostic Center, Kapasia Branch">রেডিয়াম ডায়াগনস্টিক সেন্টার, কাপাসিয়া শাখা</strong></p>
+                                                <p data-bn="📍এডমিরাল মার্কেট, মেইন রোড, কাপাসিয়া বাজার, কাপাসিয়া, গাজীপুর" data-en="📍Admiral Market, Main Road, Kapasia Bazar, Kapasia, Gazipur">📍এডমিরাল মার্কেট, মেইন রোড, কাপাসিয়া বাজার, কাপাসিয়া, গাজীপুর</p>
+                                                <p>📞 <a href="tel:+8801730756770" style="color: inherit; text-decoration: none;" data-bn="০১৭৩০৭৫৬৭৭০" data-en="01730756770">০১৭৩০৭৫৬৭৭০</a>, <a href="tel:+8801730756780" style="color: inherit; text-decoration: none;" data-bn="০১৭৩০৭৫৬৭৮০" data-en="01730756780">০১৭৩০৭৫৬৭৮০</a></p>
+                                                <div class="schedule">
+                                                    <h5 data-bn="⏰ সময়সূচী" data-en="⏰ Schedule">⏰ সময়সূচী</h5>
+                                                    <div class="schedule-item">
+                                                        <span class="day" data-bn="প্রতি শুক্রবার ১০:০০ AM - ২:০০ PM" data-en="Every Friday 10:00 AM - 2:00 PM">প্রতি শুক্রবার ১০:০০ AM - ২:০০ PM</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- 4th chamber card -->
+                                        <div class="chamber-card primary-chamber">
+                                            <div class="chamber-details">
+                                                <p><strong data-bn="পপুলার ডায়াগনস্টিক সেন্টার, ইংলিশ রোড শাখা" data-en="Popular Diagnostic Center, English Road Branch">পপুলার ডায়াগনস্টিক সেন্টার, ইংলিশ রোড শাখা</strong></p>
+                                                <p data-bn="📍২ নং ইংলিশ রোড (রায় সাহেব বাজার মোড়), ঢাকা" data-en="📍2 English Road (Ray Saheb Bazar Mor), Dhaka">📍২ নং ইংলিশ রোড (রায় সাহেব বাজার মোড়), ঢাকা</p>
+                                                <p>📞 <span data-bn="হটলাইনঃ" data-en="Hotline:">হটলাইনঃ</span> <a href="tel:+8809666787802" style="color: inherit; text-decoration: none;" data-bn="০৯৬৬৬৭৮৭৮০২" data-en="09666787802">০৯৬৬৬৭৮৭৮০২</a></p>
+                                                <div class="schedule">
+                                                    <h5 data-bn="⏰ সময়সূচী" data-en="⏰ Schedule">⏰ সময়সূচী</h5>
+                                                    <div class="schedule-item">
+                                                        <span class="day" data-bn="প্রতিদিন বিকাল ৫:০০ - সন্ধ্যা ৭:০০" data-en="Daily 5:00 PM - 7:00 PM">প্রতিদিন বিকাল ৫:০০ - সন্ধ্যা ৭:০০</span>
+                                                    </div>
+                                                    <div class="schedule-item">
+                                                        <span class="day" data-bn="(শুক্রবার ও সরকারী ছুটির দিন ব্যতীত)" data-en="(Except Friday & Government Holidays)">(শুক্রবার ও সরকারী ছুটির দিন ব্যতীত)</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="membership">
+                        <div class="membership-content">
+                            <h3 data-bn="🏆 সদস্যপদ ও আন্তর্জাতিক স্বীকৃতি" data-en="🏆 Membership & International Recognition">🏆 সদস্যপদ ও আন্তর্জাতিক স্বীকৃতি</h3>
+                            <p class="membership-intro" data-bn="ডাঃ মোছাব্বির দেশের গণ্ডি পেরিয়ে আন্তর্জাতিক অঙ্গনেও হেমাটোলজি চর্চায় সক্রিয়ভাবে যুক্ত রয়েছেন।" data-en="Dr. Moshabbir is actively involved in the practice of hematology across the country and in the international arena.">ডাঃ মোছাব্বির দেশের গণ্ডি পেরিয়ে আন্তর্জাতিক অঙ্গনেও হেমাটোলজি চর্চায় সক্রিয়ভাবে যুক্ত রয়েছেন।</p>
+
+                            <div class="membership-list">
+                                <div class="membership-item">
+                                    <div class="membership-logo">
+                                        <img src="image/MACP.png" alt="MACP Logo" class="org-logo">
+                                    </div>
+                                    <div class="membership-details">
+                                        <h4 data-bn="মেম্বার অব আমেরিকান কলেজ অব ফিজিশিয়ান (MACP)" data-en="Member of American College of Physicians (MACP)">মেম্বার অব আমেরিকান কলেজ অব ফিজিশিয়ান (MACP)</h4>
+                                        <p class="membership-description" data-bn="আন্তর্জাতিক স্বীকৃতিপ্রাপ্ত চিকিৎসক সংস্থার সম্মানিত সদস্য। এটি একজন অভিজ্ঞ চিকিৎসকের জন্য এক উল্লেখযোগ্য আন্তর্জাতিক স্বীকৃতি।" data-en="An honorary member of an internationally recognized medical organization. This is a significant international recognition for an experienced physician.">আন্তর্জাতিক স্বীকৃতিপ্রাপ্ত চিকিৎসক সংস্থার সম্মানিত সদস্য। এটি একজন অভিজ্ঞ চিকিৎসকের জন্য এক উল্লেখযোগ্য আন্তর্জাতিক স্বীকৃতি।</p>
+
+                                    </div>
+                                </div>
+
+                                <div class="membership-item">
+                                    <div class="membership-logo">
+                                        <img src="image/HSB.webp" alt="HSB Logo" class="org-logo">
+                                    </div>
+                                    <div class="membership-details">
+                                        <h4 data-bn="লাইফ মেম্বার হেমাটোলজি সোসাইটি অব বাংলাদেশ (HSB)" data-en="Life Member Hematology Society of Bangladesh (HSB)">লাইফ মেম্বার হেমাটোলজি সোসাইটি অব বাংলাদেশ (HSB)</h4>
+                                        <p class="membership-description" data-bn="জাতীয় হেমাটোলজি সংস্থার আজীবন সদস্য। হেমাটোলজি শিক্ষার প্রসারে সক্রিয়ভাবে কাজ করে যাচ্ছেন।" data-en="A life member of the national hematology organization. He is actively working to promote hematology education.">জাতীয় হেমাটোলজি সংস্থার আজীবন সদস্য। হেমাটোলজি শিক্ষার প্রসারে সক্রিয়ভাবে কাজ করে যাচ্ছেন।</p>
+                                    </div>
+                                </div>
+
+                                <div class="membership-item">
+                                    <div class="membership-logo">
+                                        <img src="image/EHA.png" alt="EHA Logo" class="org-logo">
+                                    </div>
+                                    <div class="membership-details">
+                                        <h4 data-bn="জুনিয়র মেম্বার ইউরোপীয় হেমাটোলজি অ্যাসোসিয়েশান (EHA)" data-en="Junior Member European Hematology Association (EHA)">জুনিয়র মেম্বার ইউরোপীয় হেমাটোলজি অ্যাসোসিয়েশান (EHA)</h4>
+                                        <p class="membership-description" data-bn="ইউরোপীয় হেমাটোলজি গবেষণা ও শিক্ষা সংস্থার সদস্য। ইউরোপীয় হেমাটোলজিক গবেষণা, শিক্ষা ও সম্মেলনে নিয়মিত অংশগ্রহণ করে থাকেন।" data-en="A member of the European Hematology Research and Education Association. He regularly participates in European hematological research, education and conferences.">ইউরোপীয় হেমাটোলজি গবেষণা ও শিক্ষা সংস্থার সদস্য। ইউরোপীয় হেমাটোলজিক গবেষণা, শিক্ষা ও সম্মেলনে নিয়মিত অংশগ্রহণ করে থাকেন।</p>
+
+                                    </div>
+                                </div>
+                                <div class="membership-item">
+                                    <div class="membership-logo">
+                                        <img src="image/BMA_LOGO_HR.jpg" alt="BMA Logo" class="org-logo">
+                                    </div>
+                                    <div class="membership-details">
+                                        <h4 data-bn="আজীবন সদস্য, বাংলাদেশ মেডিকেল অ্যাসোসিয়েশন (BMA)" data-en="Life Member of the Bangladesh Medical Association (BMA)">আজীবন সদস্য, বাংলাদেশ মেডিকেল অ্যাসোসিয়েশন (BMA)</h4>
+                                        <p class="membership-description" data-bn="বাংলাদেশের চিকিৎসকদের প্রধান জাতীয় সংগঠনের একজন আজীবন সদস্য। এই সদস্যপদ দেশের চিকিৎসা অঙ্গন ও পেশাগত মানোন্নয়নের প্রতি তাঁর দৃঢ় অঙ্গীকারের পরিচায়ক" data-en="A lifetime member of the principal national organization for physicians in Bangladesh, signifying a strong commitment to the country's medical community and professional standards.">বাংলাদেশের চিকিৎসকদের প্রধান জাতীয় সংগঠনের একজন আজীবন সদস্য। এই সদস্যপদ দেশের চিকিৎসা অঙ্গন ও পেশাগত মানোন্নয়নের প্রতি তাঁর দৃঢ় অঙ্গীকারের পরিচায়ক</p>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="certificate">
+                        <div class="certificate-content">
+                            <p class="certificate-intro">ডাঃ আবদুল্লাহ আল মোছাব্বিরের একাডেমিক ও পেশাগত যোগ্যতাসমূহ</p>
+
+                            <div class="certificate-grid">
+                                <div class="certificate-category">
+                                    <div class="certificate-list">
+                                        <div class="certificate-item">
+                                            <div class="cert-icon">🏥</div>
+                                            <div class="cert-details">
+                                                <h5>MBBS (Bachelor of Medicine, Bachelor of Surgery)</h5>
+                                                <p>ঢাকা মেডিকেল কলেজ (DMC)</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="certificate-item">
+                                            <div class="cert-icon">🩺</div>
+                                            <div class="cert-details">
+                                                <h5>FCPS (Fellow of the College of Physicians and Surgeons)</h5>
+                                                <p>হেমাটোলজি বিষয়ে - বাংলাদেশ কলেজ অব ফিজিশিয়ানস অ্যান্ড সার্জনস</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="certificate-item">
+                                            <div class="cert-icon">📋</div>
+                                            <div class="cert-details">
+                                                <h5>FCPS (মেডিসিন ১ম পর্ব)</h5>
+                                                <p>বাংলাদেশ কলেজ অব ফিজিশিয়ানস অ্যান্ড সার্জনস</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <div class="certificate-category">
+                                    <div class="certificate-list">
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- চিকিৎসা সেবাসমুহ Section -->
+    <section class="medical-services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-bn="🩺 চিকিৎসা সেবাসমূহ" data-en="🩺 Medical Services">🩺 চিকিৎসা সেবাসমূহ</h2>
+                <p data-bn="ডাঃ আবদুল্লাহ আল মোছাব্বির যেসব রোগের বিশেষজ্ঞ চিকিৎসা প্রদান করেন" data-en="Dr. Abdullah Al Moshabbir specializes in treating diseases">ডাঃ আবদুল্লাহ আল মোছাব্বির যেসব রোগের বিশেষজ্ঞ চিকিৎসা প্রদান করেন</p>
+            </div>
+
+            <!-- Call-out Box -->
+            <div class="callout-box">
+                <div class="callout-content">
+                    <div class="callout-text">
+                        <p data-bn="সময়মত ও উপযুক্ত চিকিৎসার মাধ্যমে অধিকাংশ রক্তরোগ সম্পূর্ণভাবে নিরাময়যোগ্য।" data-en="With timely and appropriate treatment, most blood disorders are completely curable.">সময়মত ও উপযুক্ত চিকিৎসার মাধ্যমে অধিকাংশ রক্তরোগ সম্পূর্ণভাবে নিরাময়যোগ্য।</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="services-container">
+                <div class="services-grid">
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">🩸</span>
+                            <span class="service-text" data-bn="সকল প্রকার রক্তস্বল্পতা বা অ্যানিমিয়া" data-en="All types of anemia">সকল প্রকার রক্তস্বল্পতা বা অ্যানিমিয়া</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">🧬</span>
+                            <span class="service-text" data-bn="থ্যালাসেমিয়া (Thalassemia) ও অন্যান্য জন্মগত রক্তরোগ" data-en="Thalassemia and other congenital blood diseases">থ্যালাসেমিয়া (Thalassemia) ও অন্যান্য জন্মগত রক্তরোগ</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">🤰</span>
+                            <span class="service-text" data-bn="গর্ভাবস্থায় রক্ত বা প্লাটিলেট কমে যাওয়া" data-en="Low blood or platelets during pregnancy">গর্ভাবস্থায় রক্ত বা প্লাটিলেট কমে যাওয়া</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">🩹</span>
+                            <span class="service-text" data-bn="অস্বাভাবিক রক্তক্ষরণ ও হিমোফিলিয়া (Hemophilia)" data-en="Abnormal bleeding and hemophilia">অস্বাভাবিক রক্তক্ষরণ ও হিমোফিলিয়া (Hemophilia)</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">🫀</span>
+                            <span class="service-text" data-bn="রক্ত জমাট বেঁধে যাওয়া বা থ্রম্বোসিস (Thrombosis)" data-en="Blood clotting or thrombosis">রক্ত জমাট বেঁধে যাওয়া বা থ্রম্বোসিস (Thrombosis)</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">🔬</span>
+                            <span class="service-text" data-bn="প্লাটিলেট কমে যাওয়া ও আইটিপি (ITP)" data-en="Low platelets and ITP">প্লাটিলেট কমে যাওয়া ও আইটিপি (ITP)</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">🎗️</span>
+                            <span class="service-text" data-bn="ব্লাড ক্যান্সার (লিউকেমিয়া, লিম্ফোমা, মাইলোমা)" data-en="Blood cancer (leukemia, lymphoma, myeloma)">ব্লাড ক্যান্সার (লিউকেমিয়া, লিম্ফোমা, মাইলোমা)</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">💊</span>
+                            <span class="service-text" data-bn="ব্লাড ক্যান্সার কেমোথেরাপি" data-en="Blood cancer chemotherapy">ব্লাড ক্যান্সার কেমোথেরাপি</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">🦴</span>
+                            <span class="service-text" data-bn="অস্থিমজ্জা প্রতিস্থাপন (Bone Marrow Transplant)" data-en="Bone marrow transplant">অস্থিমজ্জা প্রতিস্থাপন (Bone Marrow Transplant)</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">🌡️</span>
+                            <span class="service-text" data-bn="ঘন ঘন জ্বর বা রক্তে ইনফেকশন" data-en="Frequent fever or blood infection">ঘন ঘন জ্বর বা রক্তে ইনফেকশন</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">⚡</span>
+                            <span class="service-text" data-bn="রক্তে আয়রনের ঘাটতিজনিত সমস্যা" data-en="Iron deficiency problems in the blood">রক্তে আয়রনের ঘাটতিজনিত সমস্যা</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">🟡</span>
+                            <span class="service-text" data-bn="রক্তস্বল্পতা জনিত জন্ডিস" data-en="Jaundice due to anemia">রক্তস্বল্পতা জনিত জন্ডিস</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">📈</span>
+                            <span class="service-text" data-bn="রক্তকনিকা অস্বাভাবিক বৃদ্ধিজনিত সমস্যা" data-en="Abnormal growth problems of blood cells">রক্তকনিকা অস্বাভাবিক বৃদ্ধিজনিত সমস্যা</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-icon">🔬</span>
+                            <span class="service-text" data-bn="ব্লাড ফিল্ম ও বোনম্যারো পরীক্ষা" data-en="Blood film and bone marrow examination">ব্লাড ফিল্ম ও বোনম্যারো পরীক্ষা</span>
+                        </div>
+                        <div class="service-description">
+                            <!-- Description placeholder - can be added later -->
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Blog Posts Section -->
+    <section class="latest-blog-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Latest Blog Posts</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="blog-posts-grid">
+                <article class="blog-post-card">
+                    <div class="blog-post-image">
+                        <img src="image/blog_post.png" alt="Blog Post">
+                    </div>
+                    <div class="blog-post-content">
+                        <div class="blog-post-date">January 15, 2024</div>
+                        <h3 class="blog-post-title">বিশ্ব রক্তদাতা দিবস ২০২৫: রক্তদান সম্পর্কিত গুরুত্বপূর্ণ প্রশ্নোত্তর
+                        </h3>
+                        <p class="blog-post-description">প্রতি বছর ১৪ই জুন সারা বিশ্বে পালিত হয় 'বিশ্ব রক্তদাতা দিবস'।
+                            এই দিনে আমরা কৃতজ্ঞতা জানাই সেইসব স্বেচ্ছাসেবী রক্তদাতাদের, যাঁরা বিনামূল্যে রক্ত দিয়ে লাখো
+                            মানুষের জীবন বাঁচান। বাংলাদেশে প্রতিদিনই অসংখ্য মানুষ দুর্ঘটনা, অপারেশন, থ্যালাসেমিয়া,
+                            ক্যানসারসহ নানা কারণে রক্তের জন্য অপেক্ষা করেন। রক্তদান নিয়ে আমাদের মনে অনেক প্রশ্ন, দ্বিধা
+                            এবং কিছু ক্ষেত্রে ভুল ধারণাও কাজ করে।</p>
+
+                        <div class="blog-post-full-content" style="display: none;">
+                            <div class="full-content-text">
+                                প্রতি বছর ১৪ই জুন সারা বিশ্বে পালিত হয় 'বিশ্ব রক্তদাতা দিবস'। এই দিনে আমরা কৃতজ্ঞতা
+                                জানাই সেইসব স্বেচ্ছাসেবী রক্তদাতাদের, যাঁরা বিনামূল্যে রক্ত দিয়ে লাখো মানুষের জীবন
+                                বাঁচান। বাংলাদেশে প্রতিদিনই অসংখ্য মানুষ দুর্ঘটনা, অপারেশন, থ্যালাসেমিয়া, ক্যানসারসহ
+                                নানা কারণে রক্তের জন্য অপেক্ষা করেন। রক্তদান নিয়ে আমাদের মনে অনেক প্রশ্ন, দ্বিধা এবং
+                                কিছু ক্ষেত্রে ভুল ধারণাও কাজ করে।
+                                আসুন জেনে নিই রক্তদান সম্পর্কে গুরুত্বপূর্ণ কিছু প্রশ্নের উত্তর।
+                                ১। রক্তদান কারা করতে পারেন?
+                                উত্তর: ১৮ থেকে ৬০ বছর বয়সী, শারীরিকভাবে সুস্থ, অন্তত ৫০ কেজি ওজন হলে রক্তদান করা যায়।
+                                হিমোগ্লোবিন (HB%) ১২.৫-এর বেশি থাকতে হবে।
+                                ২। কাদের রক্তদান করা উচিত নয়?
+                                উত্তর: হেপাটাইটিস বি/সি, এইচআইভি/এইডস, ম্যালেরিয়া, যক্ষ্মা, হৃদরোগ, ডায়াবেটিস, উচ্চ
+                                রক্তচাপ, ক্যান্সার, মৃগীরোগ থাকলে রক্তদান করা যায় না। সাম্প্রতিক অপারেশন হয়েছে,
+                                গর্ভবতী বা স্তন্যদানকারী নারী, বা বিগত ৩ মাসে রক্তদান করেছেন—তাঁরা রক্ত দিতে পারবেন না।
+                                ৩। কত দিন পর পর রক্তদান করা যায়?
+                                উত্তর: পুরুষরা প্রতি ৩ মাস (৯০ দিন) পর পর এবং মহিলারা প্রতি ৪ মাস (১২০ দিন) পর পর
+                                রক্তদান করতে পারেন। এই সময়ের মধ্যে শরীর হারানো রক্ত পূরণ করে নেয়।
+                                --------------------------------------------------------
+                                ৫। রক্তদান করতে কতটা সময় লাগে?
+                                উত্তর: সম্পূর্ণ প্রক্রিয়াটিতে (রেজিস্ট্রেশন, স্বাস্থ্য পরীক্ষা, রক্তদান ও বিশ্রাম) প্রায়
+                                ৩০-৪০ মিনিট সময় লাগে। তবে মূল রক্তদান করতে মাত্র ৮-১০ মিনিট সময় লাগে। রক্ত দেওয়ার সময়
+                                একটি সুঁই ফোটানোর মতো সামান্য অনুভূতি ছাড়া আর কোনো ব্যথা হয় না।
+                                -------------------------------------------------------
+                                ৬। রক্তদানে কি কোনো পার্শ্বপ্রতিক্রিয়া আছে?
+                                উত্তর: সাধারণত কোনো মারাত্মক পার্শ্বপ্রতিক্রিয়া নেই। সামান্য দুর্বলতা, মাথা ঘোরা, বমি
+                                বমি ভাব বা ক্লান্তি লাগতে পারে, তবে বিশ্রাম ও খাবার খেলে দ্রুত ঠিক হয়ে যায়। ২৪ ঘণ্টার
+                                মধ্যে শরীরের তরল অংশ পূরণ হয়ে যায়, কয়েক সপ্তাহে লাল রক্তকণিকা পূরণ হয়।
+                                ৭। রক্তদান করলে কি স্বাস্থ্যের কোনো ক্ষতি হয়?
+                                উত্তর: এটি একটি সম্পূর্ণ ভুল ধারণা। রক্তদানের ফলে শরীর দুর্বল হয় না, বরং নতুন রক্তকণিকা
+                                তৈরির মাধ্যমে শরীর আরও সতেজ হয়। এছাড়া রক্তদানে হৃদরোগের ঝুঁকি কমে এবং বিনামূল্যে নিজের
+                                স্বাস্থ্য পরীক্ষা করার সুযোগ পাওয়া যায়।
+                                -------------------------------------------------------------
+                                ৮। রক্তদানের আগে ও পরে কী কী সতর্কতা নিতে হবে?
+                                উত্তর: রক্তদানের ৮-১২ ঘণ্টা আগে পর্যাপ্ত ঘুম নিন। রক্তদানের আগে হালকা খাবার খেতে হবে,
+                                প্রচুর পরিমাণে পানি বা তরল পান করা উচিত। পরে ১৫-৩০ মিনিট বিশ্রাম, প্রচুর পানি ও হালকা
+                                খাবার খেতে হবে। ২৪ ঘণ্টার জন্য ভারী কাজ, সিগারেট বা অ্যালকোহল এড়িয়ে চলা উচিত।
+                                ---------------------------------------------------------------
+                                ৯। রক্ত গ্রহীতার জন্য কী কী সতর্কতা জরুরি?
+                                উত্তর: রক্তদাতার রক্ত গ্রুপ ও সংক্রামক রোগ (HIV/AIDS, হেপাটাইটিস বি, হেপাটাইটিস সি,
+                                সিফিলিস ও ম্যালেরিয়া) উপস্থিতি পরীক্ষা হয়েছে কিনা নিশ্চিত করতে হবে। ডাক্তারের পরামর্শ
+                                ছাড়া কখনো রক্ত নেয়া উচিত নয়।
+                                -------------------------------------------------------------
+                                ১০। নিকট আত্মীয়দের কাছ থেকে রক্ত নেওয়া কি নিরাপদ?
+                                উত্তর: যদিও রক্তের গ্রুপ মিললে যেকোনো ব্যক্তিই রক্ত দিতে পারেন, তবে খুব নিকট আত্মীয়ের
+                                (বাবা-মা, ভাই-বোন, সন্তান, চাচা-মামা) রক্ত সরাসরি গ্রহণ করাকে চিকিৎসাবিজ্ঞানে নিরুৎসাহিত
+                                করা হয়। কারণ এতে গ্রহীতার শরীরে একটি বিরল কিন্তু মারাত্মক রোগ TA-GVHD (ট্রান্সফিউশন
+                                অ্যাসোসিয়েটেড গ্রাফট ভার্সাস হোস্ট ডিজিজ) হওয়ার ঝুঁকি থাকে। এই রোগে রোগীর নিজের ইমিউন
+                                সিস্টেম ধ্বংস হয়ে যায়। ফলস্বরূপ, এই রোগের পরিণতি প্রায় সবসময়ই মারাত্মক হয়ে থাকে,
+                                যেখানে মৃত্যুর হার ৯০%-এরও বেশি। তাই সবসময় নিকট আত্মীয়ের পরিবর্তে দূর সম্পর্কের আত্মীয়
+                                বা অনাত্মীয় দাতার রক্ত নেওয়া নিরাপদ।
+                                --------------------------------------------------------------------------
+                                প্রশ্ন ১১: সরাসরি পুরো রক্ত (Whole Blood) নেওয়া ভালো, নাকি উপাদান আলাদা করে নেওয়া ভালো?
+                                উত্তর: একজন দাতার কাছ থেকে যে রক্ত সংগ্রহ করা হয়, তাকে বলে পুরো রক্ত বা Whole Blood। এই
+                                রক্তকে বিশেষ প্রক্রিয়ায় এর বিভিন্ন উপাদানে আলাদা করা যায়, যেমন: লোহিত রক্তকণিকা (Red
+                                Blood Cells), প্লাটিলেট (Platelets) এবং প্লাজমা (Plasma)। পুরো রক্তের চেয়ে উপাদান আলাদা
+                                করে নেওয়া অনেক বেশি কার্যকর ও নিরাপদ। কারণ এতে রোগীর ঠিক যে উপাদানটি প্রয়োজন, শুধু সেটিই
+                                দেওয়া যায় এবং এক ব্যাগ রক্ত দিয়ে ২-৩ জন ভিন্ন রোগীর উপকার করা সম্ভব হয়। অপ্রয়োজনীয়
+                                উপাদান শরীরে প্রবেশ করে না বলে পার্শ্বপ্রতিক্রিয়ার ঝুঁকি অনেক কমে যায়।
+
+                                ডাঃ আবদুল্লাহ আল মোছাব্বির
+                                MBBS (DMC), BCS (স্বাস্থ্য), MACP (USA), FCPS (মেডিসিন ১ম পর্ব), FCPS (হেমাটোলজি)
+                                রক্তরোগ মেডিসিন ও ব্লাড ক্যান্সার বিশেষজ্ঞ
+                                ঢাকা মেডিকেল কলেজ হাসপাতাল
+                            </div>
+                        </div>
+
+                        <a href="#" class="read-more-link" onclick="toggleBlogContent(event, this)">Read More</a>
+                    </div>
+                </article>
+
+                <article class="blog-post-card">
+                    <div class="blog-post-image">
+                        <img src="image/poster.jpg" alt="Blog Post">
+                    </div>
+                    <div class="blog-post-content">
+                        <div class="blog-post-date">May 28, 2025</div>
+                        <h3 class="blog-post-title">বিশ্ব রক্ত ক্যান্সার দিবস ২০২৫: সচেতনতা ছড়ান, জীবন বাঁচান।</h3>
+                        <p class="blog-post-description">২৮ মে ২০২৫ পালিত হয়ে গেল বিশ্ব রক্ত ক্যান্সার দিবস। রক্ত
+                            ক্যান্সার নিয়ে আমাদের সমাজে এখনো অনেক ভুল ধারণা ও অজ্ঞতা রয়েছে। রক্ত ক্যান্সার (Blood
+                            Cancer) একটি নীরব ঘাতক, যা প্রতি বছর বিশ্বে লাখ লাখ মানুষকে আক্রান্ত করে। বাংলাদেশেও এই রোগে
+                            আক্রান্তের সংখ্যা বাড়ছে। সচেতনতা আর সঠিক চিকিৎসায় রক্ত ক্যান্সার রুগীও সুস্থ জীবন ফিরে পেতে
+                            পারেন। আসুন, এই রোগ সম্পর্কে গুরুত্বপূর্ণ কিছু তথ্য জেনে নিই এবং সবাইকে সচেতন করি।</p>
+
+                        <div class="blog-post-full-content" style="display: none;">
+                            <div class="full-content-text">
+                                <p>বিশ্ব রক্ত ক্যান্সার দিবস ২০২৫: সচেতনতা ছড়ান, জীবন বাঁচান।
+                                    ২৮ মে ২০২৫ পালিত হয়ে গেল বিশ্ব রক্ত ক্যান্সার দিবস। রক্ত ক্যান্সার নিয়ে আমাদের সমাজে
+                                    এখনো অনেক ভুল ধারণা ও অজ্ঞতা রয়েছে। রক্ত ক্যান্সার (Blood Cancer) একটি নীরব ঘাতক, যা
+                                    প্রতি বছর বিশ্বে লাখ লাখ মানুষকে আক্রান্ত করে। বাংলাদেশেও এই রোগে আক্রান্তের সংখ্যা
+                                    বাড়ছে। সচেতনতা আর সঠিক চিকিৎসায় রক্ত ক্যান্সার রুগীও সুস্থ জীবন ফিরে পেতে পারেন।
+                                    আসুন, এই রোগ সম্পর্কে গুরুত্বপূর্ণ কিছু তথ্য জেনে নিই এবং সবাইকে সচেতন করি।
+                                    জানেন কি?
+                                    - প্রতি বছর বিশ্বজুড়ে প্রায় ১২ লাখ মানুষ রক্ত ক্যান্সারে আক্রান্ত হন।
+                                    - বাংলাদেশে প্রতিবছর প্রায় ৫,০৭১ জন মানুষ রক্ত ক্যান্সারে মৃত্যুবরণ করে।
+                                    রক্ত ক্যান্সার কী?
+                                    রক্ত বা অস্থিমজ্জা (bone marrow)-তে তৈরি হওয়া ক্যান্সারকে রক্ত ক্যান্সার বলা হয়।
+                                    সাধারণত তিন ধরনের রক্ত ক্যান্সার হয়ঃ
+                                    • লিউকেমিয়া (Leukemia)
+                                    • লিম্ফোমা (Lymphoma)
+                                    • মাইলোমা (Myeloma)
+                                    কারণ কী কী?
+                                    রক্ত ক্যান্সারের সুনির্দিষ্ট কারণ সবসময় জানা যায় না, তবে কিছু ঝুঁকির কারণ রয়েছে:
+                                    ▪️ বংশগত প্রভাব
+                                    ▪️ কিছু ভাইরাস সংক্রমণ
+                                    ▪️ রেডিয়েশন বা কেমিকেলের সংস্পর্শ
+                                    ▪️ দুর্বল রোগ প্রতিরোধ ক্ষমতা
+                                    রক্ত ক্যান্সারের লক্ষণ কী কী?
+                                    রক্ত ক্যান্সারের নির্দিষ্ট কোনো লক্ষণ না থাকলেও কিছু সাধারণ উপসর্গ দেখা দিতে পারে:
+                                    ▪️ দীর্ঘদিনের জ্বর বা ঘন ঘন জ্বর
+                                    ▪️ অস্বাভাবিক রক্তপাত (নাক, মাড়ি, চামড়া ইত্যাদি থেকে)
+                                    ▪️ অতিরিক্ত দুর্বলতা, ক্লান্তিভাব, ও অরুচি
+                                    ▪️ হঠাৎ করে ওজন কমে যাওয়া
+                                    ▪️ গ্ল্যান্ড (লিম্ফ নোড) ফুলে যাওয়া
+                                    ▪️ হাড় বা অস্থিতে ব্যথা
+                                    প্রতিরোধ সম্ভব কি?
+                                    সব রক্ত ক্যান্সার প্রতিরোধযোগ্য নয়, তবে স্বাস্থ্যকর জীবনধারা, তামাক ও ক্ষতিকর
+                                    কেমিকেল থেকে দূরে থাকা, নিয়মিত স্বাস্থ্য পরীক্ষা ঝুঁকি কমাতে সাহায্য করতে পারে।
+                                    চিকিৎসার জন্য কোথায় যাবেন?
+                                    রক্ত ক্যান্সারের জন্য বিশেষজ্ঞ চিকিৎসক হলেন Hematologist (রক্ত রোগ বিশেষজ্ঞ) ।
+                                    যেকোনো সন্দেহজনক উপসর্গে দেরি না করে একজন হেমাটোলজিস্টের পরামর্শ নিন। আধুনিক চিকিৎসা
+                                    পদ্ধতির মাধ্যমে অনেক রোগীই সুস্থ হচ্ছেন।
+                                    মনে রাখুনঃ প্রাথমিক পর্যায়ে শনাক্ত হলে অধিকাংশ রক্ত ক্যানসার নিরাময়যোগ্য!
+                                    #WorldBloodCancerDay2025 #BloodCancerAwareness #Hematology #Bangladesh
+                                    সূত্রসমূহ:
+                                    1. World Health Organization (WHO), 2024
+                                    2. GLOBOCAN Bangladesh, 2020
+                                    3. Bangladesh Medical Research Council (BMRC), 2023</p>
+                            </div>
+                        </div>
+
+                        <a href="#" class="read-more-link" onclick="toggleBlogContent(event, this)">Read More</a>
+                    </div>
+                </article>
+
+                <article class="blog-post-card">
+                    <div class="blog-post-image">
+                        <img src="image/doctor.jpg" alt="Blog Post">
+                    </div>
+                    <div class="blog-post-content">
+                        <div class="blog-post-date">January 5, 2024</div>
+                        <h3 class="blog-post-title">The Importance of Regular Blood Tests</h3>
+                        <p class="blog-post-description">Why routine blood work is crucial for early detection and
+                            prevention of serious blood disorders.</p>
+
+                        <div class="blog-post-full-content" style="display: none;">
+                            <div class="full-content-text">
+                                <h4>Early Detection Saves Lives</h4>
+                                <p>Regular blood testing is one of the most powerful tools in preventive medicine. Many
+                                    serious blood disorders develop silently, showing no symptoms until they reach
+                                    advanced stages. Routine blood work can detect these conditions early when treatment
+                                    is most effective.</p>
+
+                                <h4>Essential Blood Tests for Health Monitoring</h4>
+                                <p><strong>Complete Blood Count (CBC):</strong> This fundamental test measures different
+                                    blood cell types and can detect anemia, infections, leukemia, and other blood
+                                    disorders.</p>
+
+                                <p><strong>Basic Metabolic Panel:</strong> Evaluates kidney function, blood sugar
+                                    levels, and electrolyte balance, which can affect blood health.</p>
+
+                                <p><strong>Lipid Profile:</strong> Checks cholesterol and triglyceride levels, important
+                                    for cardiovascular health and blood circulation.</p>
+
+                                <p><strong>Liver Function Tests:</strong> Since the liver produces many blood proteins
+                                    and clotting factors, these tests are crucial for blood health assessment.</p>
+
+                                <h4>Who Should Get Regular Blood Tests?</h4>
+                                <p><strong>Adults over 40:</strong> Annual comprehensive blood work is recommended to
+                                    screen for age-related conditions.</p>
+
+                                <p><strong>High-risk individuals:</strong> Those with family history of blood disorders,
+                                    diabetes, heart disease, or taking certain medications need more frequent
+                                    monitoring.</p>
+
+                                <p><strong>Chronic disease patients:</strong> Regular monitoring helps track disease
+                                    progression and treatment effectiveness.</p>
+
+                                <h4>What Abnormal Results May Indicate</h4>
+                                <p>Low red blood cell counts may suggest anemia, while elevated white blood cells could
+                                    indicate infection or blood cancer. Abnormal platelet counts might signal bleeding
+                                    disorders or bone marrow problems.</p>
+
+                                <h4>Taking Action</h4>
+                                <p>Don't wait for symptoms to appear. Schedule regular blood tests with your healthcare
+                                    provider. Early detection through routine screening can prevent complications and
+                                    save lives.</p>
+
+                                <p><strong>Remember:</strong> Blood tests are your window into your body's internal
+                                    health. Make them a regular part of your healthcare routine.</p>
+                            </div>
+                        </div>
+
+                        <a href="#" class="read-more-link" onclick="toggleBlogContent(event, this)">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+
+    <!-- Footer Start -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <div class="logo-container">
+                    <img src="image/iconnn.png" alt="Doctor Logo" class="nav-logo-img" style="background:white;">
+                    <div class="logo-text">
+                        <h2 data-bn="ডাঃ আবদুল্লাহ আল মোছাব্বির" data-en="Dr. Abdullah Al Mosabbir">ডাঃ আবদুল্লাহ আল মোছাব্বির</h2>
+                        <p class="specialty-highlight" data-bn="হেমাটোলজিস্ট ও গবেষক" data-en="Hematologist & Researcher">হেমাটোলজিস্ট ও গবেষক</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4 data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</h4>
+                <ul>
+                    <li><i class="fa fa-envelope"></i> <span data-bn="Mosabbir.abdullah@gmail.com" data-en="Mosabbir.abdullah@gmail.com">Mosabbir.abdullah@gmail.com</span></li>
+                    <li><i class="fa fa-phone"></i> <a href="https://wa.me/8801717219670?text=Hello%20Dr.%20Abdullah%20Al%20Mosabbir,%20I%20would%20like%20to%20make%20an%20appointment." target="_blank" style="color: inherit; text-decoration: none;" data-bn="+880 1717-219670" data-en="+880 1717-219670">+880 1717-219670</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4 data-bn="অনুসরণ করুন" data-en="Follow">অনুসরণ করুন</h4>
+                           <div class="social-icons">
+             <div class="social-links">
+               <a href="https://www.facebook.com/DrMosabbirHematologist" class="social-link facebook" title="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
+               <a href="#" class="social-link youtube" title="YouTube"><i class="fab fa-youtube"></i></a>
+                               <a href="https://wa.me/8801717219670" class="social-link whatsapp" title="WhatsApp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                               <a href="https://www.instagram.com/drmosabbirhematologist" class="social-link instagram" title="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+               <a href="https://www.linkedin.com/in/drmosabbirhematologist" class="social-link linkedin" title="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                               <a href="https://x.com/DrMosabbirBD" class="social-link twitter" title="X (Twitter)" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://orcid.org/0000-0002-8872-9423" class="social-link orcid" title="ORCID" target="_blank"><i class="fab fa-orcid"></i></a>
+             </div>
+           </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <!-- Diagnostic Centers Section -->
+            <div class="centers-header">
+            </div>
+
+            <div class="centers-grid">
+                <!-- Ibn Sina Diagnostic Center -->
+                <div class="center-card">
+                    <div class="center-logo">
+                        <div class="crescent-icon">☪️</div>
+                        <h3 data-bn="ইবনে সিনা ডায়াগনস্টিক সেন্টার" data-en="Ibn Sina Diagnostic Center">ইবনে সিনা ডায়াগনস্টিক সেন্টার</h3>
+                        <p class="center-location" data-bn="যাত্রাবাড়ী, ঢাকা" data-en="Jatrabari, Dhaka">যাত্রাবাড়ী, ঢাকা</p>
+                    </div>
+                    <div class="center-details">
+                        <div class="contact-info">
+                            <div class="info-item">
+                                <span>📞 <span data-bn="হটলাইন:" data-en="Hotline:">হটলাইন:</span> <a href="tel:09610009626" style="color: inherit; text-decoration: none;" data-bn="০৯৬১০০৯৬২৬" data-en="09610009626">০৯৬১০০৯৬২৬</a></span>
+                            </div>
+                            <div class="info-item">
+                                <span data-bn="⏰ সময়: প্রতিদিন দুপুর ২.০০ টা - ৪.০০ টা" data-en="⏰ Time: Daily 2.00 PM - 4.00 PM">⏰ সময়: প্রতিদিন দুপুর ২.০০ টা - ৪.০০ টা</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medinova English Road Branch -->
+                <div class="center-card">
+                    <div class="center-logo">
+                        <div class="crescent-icon">🏥</div>
+                        <h3 data-bn="মেডিনোভা ইংলিশ রোড শাখা" data-en="Medinova English Road Branch">মেডিনোভা ইংলিশ রোড শাখা</h3>
+                        <p class="center-location" data-bn="ঢাকা" data-en="Dhaka">ঢাকা</p>
+                    </div>
+                    <div class="center-details">
+                        <div class="contact-info">
+                            <div class="info-item">
+                                <span>📞 <span data-bn="হটলাইন:" data-en="Hotline:">হটলাইন:</span> <a href="tel:01731349359"
+                                        style="color: inherit; text-decoration: none;" data-bn="০১৭৩১৩৪৯৩৫৯" data-en="01731349359">০১৭৩১৩৪৯৩৫৯</a></span>
+                            </div>
+                            <div class="info-item">
+                                <span data-bn="⏰ সময়: প্রতিদিন বিকাল ৩.০০ টা - ৫.০০ টা" data-en="⏰ Time: Daily 3:00 PM - 5:00 PM">⏰ সময়: প্রতিদিন বিকাল ৩.০০ টা - ৫.০০ টা</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Radium Diagnostic Center -->
+                <div class="center-card">
+                    <div class="center-logo">
+                        <div class="crescent-icon">🔬</div>
+                        <h3 data-bn="রেডিয়াম ডায়াগনস্টিক সেন্টার" data-en="Radium Diagnostic Center">রেডিয়াম ডায়াগনস্টিক সেন্টার</h3>
+                        <p class="center-location" data-bn="কাপাসিয়া, গাজীপুর" data-en="Kapasia, Gazipur">কাপাসিয়া, গাজীপুর</p>
+                    </div>
+                    <div class="center-details">
+                        <div class="contact-info">
+                            <div class="info-item">
+                                <span>📞 <span data-bn="হটলাইন:" data-en="Hotline:">হটলাইন:</span> <a href="tel:01730756770"
+                                        style="color: inherit; text-decoration: none;" data-bn="০১৭৩০৭৫৬৭৭০" data-en="01730756770">০১৭৩০৭৫৬৭৭০</a></span>
+                            </div>
+                                        <div class="info-item">
+                <span data-bn="⏰ সময়: প্রতি শুক্রবার সকাল ১০ টা - ২ টা" data-en="⏰ Time: Every Friday 10 AM - 2 PM">⏰ সময়: প্রতি শুক্রবার সকাল ১০ টা - ২ টা</span>
+            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Popular Diagnostic Center -->
+                <div class="center-card">
+                    <div class="center-logo">
+                        <div class="crescent-icon">🏥</div>
+                        <h3 data-bn="পপুলার ডায়াগনস্টিক সেন্টার" data-en="Popular Diagnostic Center">পপুলার ডায়াগনস্টিক সেন্টার</h3>
+                        <p class="center-location" data-bn="ইংলিশ রোড, ঢাকা" data-en="English Road, Dhaka">ইংলিশ রোড, ঢাকা</p>
+                    </div>
+                    <div class="center-details">
+                        <div class="contact-info">
+                            <div class="info-item">
+                                <span>📞 <span data-bn="হটলাইন:" data-en="Hotline:">হটলাইন:</span> <a href="tel:09666787802"
+                                        style="color: inherit; text-decoration: none;" data-bn="০৯৬৬৬৭৮৭৮০২" data-en="09666787802">০৯৬৬৬৭৮৭৮০২</a></span>
+                            </div>
+                            <div class="info-item">
+                                <span data-bn="⏰ সময়: প্রতিদিন বিকাল ৫ টা - ৭ টা" data-en="⏰ Time: Daily 5 PM - 7 PM">⏰ সময়: প্রতিদিন বিকাল ৫ টা - ৭ টা</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align:center; margin-top:2rem; color:#fff; opacity:0.8;">
+                &copy; 2025 ডাঃ আবদুল্লাহ আল মোছাব্বির. সর্বস্বত্ব সংরক্ষিত।
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

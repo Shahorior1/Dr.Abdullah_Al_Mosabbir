@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment - Dr. Abdullah Al Mosabbir</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image/png fav.png">
+    <link rel="shortcut icon" type="image/png" href="image/png fav.png">
+    <link rel="apple-touch-icon" href="image/png fav.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+
+        <!-- Main Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Left Section: Logo -->
+                <div class="nav-left">
+                    <div class="nav-logo">
+                        <a href="index.html" class="logo-container clickable-logo">
+                            <img src="image/iconnn.png" alt="ডাঃ আবদুল্লাহ আল মোছাব্বির লোগো" class="nav-logo-img">
+                            <div class="logo-text">
+                                <h2 data-bn="ডাঃ আবদুল্লাহ আল মোছাব্বির" data-en="Dr. Abdullah Al Mosabbir" style="color: white !important; text-decoration: none !important;">ডাঃ আবদুল্লাহ আল মোছাব্বির</h2>
+                                <p data-bn="হেমাটোলজিস্ট ও গবেষক" data-en="Hematologist & Researcher" style="color: rgba(255, 255, 255, 0.9) !important; text-decoration: none !important;">হেমাটোলজিস্ট ও গবেষক</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Center Section: Navigation Menu -->
+                <div class="nav-center">
+                    <ul class="nav-menu">
+                        <li><a href="index.html" class="nav-link" data-bn="হোম" data-en="Home">হোম</a></li>
+                        <li><a href="about.html" class="nav-link" data-bn="পরিচিতি" data-en="About">পরিচিতি</a></li>
+                        <li><a href="appointment.html" class="nav-link active" data-bn="চেম্বার সমূহ" data-en="Chambers">চেম্বার সমূহ</a></li>
+                        <li><a href="research.html" class="nav-link" data-bn="গবেষণা" data-en="Research">গবেষণা</a></li>
+                    </ul>
+                </div>
+
+                <!-- Right Section: Language & Appointment -->
+                <div class="nav-right">
+                    <div class="language-switcher">
+                        <button id="lang-toggle-btn" class="lang-switch-btn" aria-label="Switch Language">En</button>
+                    </div>
+                    <div class="appointment-button">
+                        <a href="appointment.html" class="btn-appointment" data-bn="অ্যাপয়েন্টমেন্ট" data-en="Appointment">অ্যাপয়েন্টমেন্ট</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Hamburger -->
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Appointment Section -->
+    <section class="appointment-section">
+        <div class="container">
+            <div class="appointment-header">
+                <h1 data-bn="🏥 অ্যাপয়েন্টমেন্ট ও চেম্বার তথ্য" data-en="🏥 Appointment and Chamber Information">🏥 অ্যাপয়েন্টমেন্ট ও চেম্বার তথ্য</h1>
+                <p data-bn="আপনার সুবিধাজনক সময়ে অ্যাপয়েন্টমেন্ট নিন" data-en="Make an appointment at your convenience">আপনার সুবিধাজনক সময়ে অ্যাপয়েন্টমেন্ট নিন</p>
+            </div>
+            
+            <div class="chambers-grid appointment-chamber-row">
+                <!-- 1st Chamber Card -->
+                <div class="chamber-card appointment-chamber">
+                    <h3 class="chamber-title" data-bn="ইবনে সিনা ডায়াগনস্টিক এন্ড কনসালটেশান সেন্টার, যাত্রাবাড়ী শাখা" data-en="Ibn Sina Diagnostic and Consultation Center, Jatrabari Branch">ইবনে সিনা ডায়াগনস্টিক এন্ড কনসালটেশান সেন্টার, যাত্রাবাড়ী শাখা</h3>
+                    <p class="chamber-address"><span class="icon">📍</span> <span data-bn="বাড়ি # ৭৯/১/ই, ডেমরা রোড, বিবির বাগিচা, উত্তর যাত্রাবাড়ী, ঢাকা- ১২০৪" data-en="House # 79/1/E, Demra Road, Bibi Bagicha, North Jatrabari, Dhaka- 1204">বাড়ি # ৭৯/১/ই, ডেমরা রোড, বিবির বাগিচা, উত্তর যাত্রাবাড়ী, ঢাকা- ১২০৪</span></p>
+                    <p class="chamber-phone"><span class="icon">📞</span> <a href="tel:+8809610009626" style="color: inherit; text-decoration: none;" data-bn="০৯৬১০০০৯৬২৬" data-en="09610009626">০৯৬১০০০৯৬২৬</a></p>
+                    <div class="chamber-schedule">
+                        <div class="schedule-header"><span class="icon">⏰</span> <span class="schedule-title">সময়সূচী</span></div>
+                        <div class="schedule-body">
+                            <div class="schedule-item" data-bn="রবি, মঙ্গল ও বৃহস্পতিবার" data-en="Sunday, Tuesday & Thursday">রবি, মঙ্গল ও বৃহস্পতিবার</div>
+                            <div class="schedule-item" data-bn="সন্ধা ৬:০০ - রাত ৯:০০" data-en="6:00 PM - 9:00 PM">সন্ধা ৬:০০ - রাত ৯:০০</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 2nd Chamber Card -->
+                <div class="chamber-card appointment-chamber">
+                    <h3 class="chamber-title" data-bn="মেডিনোভা, ইংলিশ রোড শাখা" data-en="Medinova, English Road Branch">মেডিনোভা, ইংলিশ রোড শাখা</h3>
+                    <p class="chamber-address"><span class="icon">📍</span> <span data-bn="৩১, জনসন রোড (রায় সাহেব বাজার), ঢাকা-১১০০" data-en="31, Johnson Road (Roy Saheb Bazar), Dhaka-1100">৩১, জনসন রোড (রায় সাহেব বাজার), ঢাকা-১১০০</span></p>
+                    <p class="chamber-phone"><span class="icon">📞</span> <a href="tel:+8801731349359" style="color: inherit; text-decoration: none;" data-bn="০১৭৩১৩৪৯৩৫৯" data-en="01731349359">০১৭৩১৩৪৯৩৫৯</a></p>
+                    <div class="chamber-schedule">
+                        <div class="schedule-header"><span class="icon">⏰</span> <span class="schedule-title">সময়সূচী</span></div>
+                        <div class="schedule-body">
+                            <div class="schedule-item" data-bn="প্রতিদিন বিকাল ৩:০০ - সন্ধ্যা ৫:০০" data-en="Daily 3:00 PM - 5:00 PM">প্রতিদিন বিকাল ৩:০০ - সন্ধ্যা ৫:০০</div>
+                            <div class="schedule-item" data-bn="(শুক্রবার ও সরকারী ছুটির দিন ব্যতীত)" data-en="(Except Friday & Government Holidays)">(শুক্রবার ও সরকারী ছুটির দিন ব্যতীত)</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 3rd Chamber Card -->
+                <div class="chamber-card appointment-chamber">
+                    <h3 class="chamber-title" data-bn="রেডিয়াম ডায়াগনস্টিক সেন্টার, কাপাসিয়া শাখা" data-en="Radium Diagnostic Center, Kapasia Branch">রেডিয়াম ডায়াগনস্টিক সেন্টার, কাপাসিয়া শাখা</h3>
+                    <p class="chamber-address"><span class="icon">📍</span> <span data-bn="এডমিরাল মার্কেট, মেইন রোড, কাপাসিয়া বাজার, কাপাসিয়া, গাজীপুর" data-en="Admiral Market, Main Road, Kapasia Bazar, Kapasia, Gazipur">এডমিরাল মার্কেট, মেইন রোড, কাপাসিয়া বাজার, কাপাসিয়া, গাজীপুর</span></p>
+                    <p class="chamber-phone"><span class="icon">📞</span> <a href="tel:+8801730756770" style="color: inherit; text-decoration: none;" data-bn="০১৭৩০৭৫৬৭৭০" data-en="01730756770">০১৭৩০৭৫৬৭৭০</a>, <a href="tel:+8801730756780" style="color: inherit; text-decoration: none;" data-bn="০১৭৩০৭৫৬৭৮০" data-en="01730756780">০১৭৩০৭৫৬৭৮০</a></p>
+                    <div class="chamber-schedule">
+                        <div class="schedule-header"><span class="icon">⏰</span> <span class="schedule-title">সময়সূচী</span></div>
+                        <div class="schedule-body">
+                            <div class="schedule-item" data-bn="প্রতি শুক্রবার ১০:০০ AM - ২:০০ PM" data-en="Every Friday 10:00 AM - 2:00 PM">প্রতি শুক্রবার ১০:০০ AM - ২:০০ PM</div>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- 4th Chamber Card -->
+                <div class="chamber-card appointment-chamber">
+                    <h3 class="chamber-title" data-bn="পপুলার ডায়াগনস্টিক সেন্টার, ইংলিশ রোড শাখা" data-en="Popular Diagnostic Center, English Road Branch">পপুলার ডায়াগনস্টিক সেন্টার, ইংলিশ রোড শাখা</h3>
+                    <p class="chamber-address"><span class="icon">📍</span> <span data-bn="২ নং ইংলিশ রোড (রায় সাহেব বাজার মোড়), ঢাকা" data-en="2 English Road (Ray Saheb Bazar Mor), Dhaka">২ নং ইংলিশ রোড (রায় সাহেব বাজার মোড়), ঢাকা</span></p>
+                                         <p class="chamber-phone"><span class="icon">📞</span> <a href="tel:+8809666787802" style="color: inherit; text-decoration: none;" data-bn="০৯৬৬৬৭৮৭৮০২" data-en="09666787802">০৯৬৬৬৭৮৭৮০২</a></p>
+                    <div class="chamber-schedule">
+                        <div class="schedule-header">
+                            <span class="icon">⏰</span> 
+                            <span class="schedule-title" data-bn="সময়সূচী" data-en="Schedule">সময়সূচী</span>
+                        </div>
+                        <div class="schedule-body">
+                            <div class="schedule-item" data-bn="প্রতিদিন বিকাল ৫:০০ - সন্ধ্যা ৭:০০" data-en="Daily 5:00 PM - 7:00 PM">প্রতিদিন বিকাল ৫:০০ - সন্ধ্যা ৭:০০</div>
+                            <div class="schedule-item" data-bn="(শুক্রবার ও সরকারী ছুটির দিন ব্যতীত)" data-en="(Except Friday & Government Holidays)">(শুক্রবার ও সরকারী ছুটির দিন ব্যতীত)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    
+    <!-- Footer Start -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-section">
+          <div class="logo-container">
+            <img src="image/iconnn.png" alt="Doctor Logo" class="nav-logo-img" style="background:white;">
+            <div class="logo-text">
+              <h2>ডাঃ আবদুল্লাহ আল মোছাব্বির</h2>
+              <p class="specialty-highlight">হেমাটোলজিস্ট ও গবেষক</p>
+            </div>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>যোগাযোগ</h4>
+          <ul>
+            <li><i class="fa fa-envelope"></i> Mosabbir.abdullah@gmail.com</li>
+            <li><i class="fa fa-phone"></i> +880 1717-219670</li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>অনুসরণ করুন</h4>
+                     <div class="social-icons">
+             <div class="social-links">
+               <a href="https://www.facebook.com/DrMosabbirHematologist" class="social-link facebook" title="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
+               <a href="#" class="social-link youtube" title="YouTube"><i class="fab fa-youtube"></i></a>
+                               <a href="https://wa.me/8801717219670" class="social-link whatsapp" title="WhatsApp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                               <a href="https://www.instagram.com/drmosabbirhematologist" class="social-link instagram" title="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+               <a href="https://www.linkedin.com/in/drmosabbirhematologist" class="social-link linkedin" title="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                               <a href="https://x.com/DrMosabbirBD" class="social-link twitter" title="X (Twitter)" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://orcid.org/0000-0002-8872-9423" class="social-link orcid" title="ORCID" target="_blank"><i class="fab fa-orcid"></i></a>
+             </div>
+           </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-card-row" style="display:flex; flex-wrap:wrap; gap:2rem; justify-content:center; align-items:stretch; margin-bottom:2rem;">
+          <!-- Card 1: Ibn Sina Diagnostic & Consultation Center, Jatrabari -->
+          <div style="background:rgba(255,255,255,0.08); border-radius:16px; padding:1.5rem 1.2rem; min-width:260px; max-width:340px; flex:1 1 260px; box-shadow:0 2px 12px rgba(220,53,69,0.08); border:1.5px solid #fff; color:#fff; text-align:left;">
+            <div style="color:#dc3545; font-weight:700; margin-bottom:0.7rem;">ইবনে সিনা ডায়াগনস্টিক এন্ড কনসালটেশান সেন্টার, যাত্রাবাড়ী শাখা</div>
+            <div style="margin-bottom:0.5rem;">📍বাড়ি # ৭৯/১/ই, ডেমরা রোড, বিবির বাগিচা, উত্তর যাত্রাবাড়ী, ঢাকা- ১২০৪</div>
+                            <div style="font-weight:600; color:#fff;">📞 <span data-bn="হটলাইনঃ" data-en="Hotline:">হটলাইনঃ</span> <a href="tel:+8809610009626" style="color: inherit; text-decoration: none;">০৯৬১০০০৯৬২৬</a></div>
+          </div>
+          <!-- Card 2: Medinova, English Road -->
+          <div style="background:rgba(255,255,255,0.08); border-radius:16px; padding:1.5rem 1.2rem; min-width:260px; max-width:340px; flex:1 1 260px; box-shadow:0 2px 12px rgba(220,53,69,0.08); border:1.5px solid #fff; color:#fff; text-align:left;">
+            <div style="color:#dc3545; font-weight:700; margin-bottom:0.7rem;">মেডিনোভা, ইংলিশ রোড শাখা</div>
+            <div style="margin-bottom:0.5rem;">📍৩১, জনসন রোড (রায় সাহেব বাজার), ঢাকা-১১০০</div>
+                            <div style="font-weight:600; color:#fff;">📞 <span data-bn="হটলাইনঃ" data-en="Hotline:">হটলাইনঃ</span> <a href="tel:+8801731349359" style="color: inherit; text-decoration: none;">০১৭৩১৩৪৯৩৫৯</a></div>
+          </div>
+          <!-- Card 3: Radium Diagnostic Center, Kapasia -->
+          <div style="background:rgba(255,255,255,0.08); border-radius:16px; padding:1.5rem 1.2rem; min-width:260px; max-width:340px; flex:1 1 260px; box-shadow:0 2px 12px rgba(220,53,69,0.08); border:1.5px solid #fff; color:#fff; text-align:left;">
+            <div style="color:#dc3545; font-weight:700; margin-bottom:0.7rem;">রেডিয়াম ডায়াগনস্টিক সেন্টার, কাপাসিয়া শাখা</div>
+            <div style="margin-bottom:0.5rem;">📍এডমিরাল মার্কেট, মেইন রোড, কাপাসিয়া বাজার, কাপাসিয়া, গাজীপুর</div>
+            <div style="font-weight:600; color:#fff;">📞 <span data-bn="হটলাইনঃ" data-en="Hotline:">হটলাইনঃ</span> <a href="tel:+8801730756770" style="color: inherit; text-decoration: none;" data-bn="০১৭৩০৭৫৬৭৭০" data-en="01730756770">০১৭৩০৭৫৬৭৭০</a>, <a href="tel:+8801730756780" style="color: inherit; text-decoration: none;" data-bn="০১৭৩০৭৫৬৭৮০" data-en="01730756780">০১৭৩০৭৫৬৭৮০</a></div>
+          </div>
+          <!-- Card 4: Popular Diagnostic Center, English Road -->
+          <div style="background:rgba(255,255,255,0.08); border-radius:16px; padding:1.5rem 1.2rem; min-width:260px; max-width:340px; flex:1 1 260px; box-shadow:0 2px 12px rgba(220,53,69,0.08); border:1.5px solid #fff; color:#fff; text-align:left;">
+            <div style="color:#dc3545; font-weight:700; margin-bottom:0.7rem;" data-bn="পপুলার ডায়াগনস্টিক সেন্টার, ইংলিশ রোড শাখা" data-en="Popular Diagnostic Center, English Road Branch">পপুলার ডায়াগনস্টিক সেন্টার, ইংলিশ রোড শাখা</div>
+            <div style="margin-bottom:0.5rem;" data-bn="📍২ নং ইংলিশ রোড (রায় সাহেব বাজার মোড়), ঢাকা" data-en="📍2 English Road (Ray Saheb Bazar Mor), Dhaka">📍২ নং ইংলিশ রোড (রায় সাহেব বাজার মোড়), ঢাকা</div>
+                         <div style="font-weight:600; color:#fff;">📞 <span data-bn="হটলাইনঃ" data-en="Hotline:">হটলাইনঃ</span> <a href="tel:+8809666787802" style="color: inherit; text-decoration: none;" data-bn="০৯৬৬৬৭৮৭৮০২" data-en="09666787802">০৯৬৬৬৭৮৭৮০২</a></div>
+          </div>
+        </div>
+        &copy; 2025 ডাঃ আবদুল্লাহ আল মোছাব্বির. সর্বস্বত্ব সংরক্ষিত।
+      </div>
+    </footer>
+</body>
+</html> 
